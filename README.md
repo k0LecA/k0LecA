@@ -114,6 +114,6 @@ Software Engineering student at **VilniusTech**. Interested in backend engineeri
 ### 📊 GitHub Stats
 
 <p align="left">
-  <img src="https://github-readme-stats-extended.vercel.app/api?username=k0LecA&show_icons=true&theme=calm&border_radius=10" height="150" alt="GitHub Stats" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=k0LecA&show_icons=true&theme=calm&border_radius=10" height="150" alt="GitHub Stats" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=k0LecA&theme=calm&hide_border=false" height="150" alt="GitHub Streak" />
 </p>
